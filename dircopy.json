@@ -1,0 +1,37 @@
+{
+  "type": "fs",
+  "name": "pl-dircopy",
+  "dock_image": "docker.io/backplane/true:20260506@sha256:377a8f425b7a0ec424738ae0ddf2f83775ab95d872f7cf00bc63d4fa0d2aecdc",
+  "parameters": [
+    {
+      "name": "dir",
+      "type": "unextpath",
+      "optional": false,
+      "flag": "--dir",
+      "short_flag": "--dir",
+      "action": "store",
+      "help": "directories to be copied",
+      "default": null,
+      "ui_exposed": true
+    }
+  ],
+  "icon": "",
+  "authors": "actualben <actualben@users.noreply.github.com>, FNNDSC <dev@babyMRI.org>",
+  "title": "A ChRIS fs app to copy obj storage directories",
+  "category": "utility",
+  "description": "A plugin fs app to copy one or more obj storage directories",
+  "documentation": "https://chrisproject.org/docs/plugins#no-op",
+  "license": "LGPL-2.1",
+  "version": "3.0.0",
+  "selfpath": "no-",
+  "selfexec": "op",
+  "execshell": "/true",
+  "max_number_of_workers": 1,
+  "min_number_of_workers": 1,
+  "max_memory_limit": "1024Mi",
+  "min_memory_limit": "128Mi",
+  "max_cpu_limit": "1000m",
+  "min_cpu_limit": "250m",
+  "max_gpu_limit": 0,
+  "min_gpu_limit": 0
+}
