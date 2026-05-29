@@ -21,7 +21,7 @@
   "category": "utility",
   "description": "A plugin fs app to copy one or more obj storage directories",
   "documentation": "https://chrisproject.org/docs/plugins#no-op",
-  "license": "LGPL-2.1",
+  "license": "MIT",
   "version": "3.0.0",
   "selfpath": "no-",
   "selfexec": "op",

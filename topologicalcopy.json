@@ -43,7 +43,7 @@
   "category": "utility",
   "description": "A plugin ts app to copy filtered output dirs from a list of plugin instances",
   "documentation": "https://chrisproject.org/docs/plugins#no-op",
-  "license": "LGPL-2.1",
+  "license": "MIT",
   "version": "2.0.0",
   "selfpath": "no-",
   "selfexec": "op",
